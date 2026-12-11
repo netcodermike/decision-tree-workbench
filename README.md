@@ -8,7 +8,7 @@ Train a small CART classifier, inspect readable split rules, and query new featu
 
 - Numeric CART classifier
 - Readable split-rule tree and predictions
-- Decision-region chart and JSON export
+- Decision-region chart, explainable query path, and JSON export
 
 ## Requirements
 
@@ -30,7 +30,7 @@ See [docs/usage.md](docs/usage.md) for a walkthrough and [docs/architecture.md](
 
 ## Boundaries
 
-Trained on supplied examples, with no held-out accuracy claim. Chart axes are fixed to 0–10.
+Trained on supplied examples, with no held-out accuracy claim. The chart scales to the training examples and query. The prediction path shows every feature comparison and the number of training examples at the chosen leaf.
 
 ## Privacy
 
